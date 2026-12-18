@@ -2,7 +2,7 @@ name: Hello
 on: workflow_dispatch
 jobs:
   hello:
-   runs-on: ubu
+   runs-on: ubuntu-latest
    steps:
      - name: hello world
        run: echo "Hello, ${{ vars.MY_NAME }}
