@@ -1,0 +1,10 @@
+name: githubs
+on: push
+jobs:
+  demo:
+   runs-on: ubuntu-latest
+   steps:
+     - name: gitclone
+       uses: actions/checkout@v4
+     - name: read the content
+       run: cat index.html
