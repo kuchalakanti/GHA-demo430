@@ -1,0 +1,10 @@
+name: Krishnapipeline
+on: push
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: krishnahello
+        run: | 
+          echo "hello krishna"
+          echo "two commands"
