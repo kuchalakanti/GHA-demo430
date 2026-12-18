@@ -1,0 +1,8 @@
+name: Hello
+on: workflow_dispatch
+jobs:
+  hello:
+   runs-on: ubu
+   steps:
+     - name: hello world
+       run: echo "Hello, ${{ vars.MY_NAME }}
